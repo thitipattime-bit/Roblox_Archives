@@ -1,2 +1,17 @@
-# Roblox_Archives
-this web has roblox all fist roblox to lasted roblox
+How to play ball bat game
+
+1.install code python
+
+2.turn on your powershell
+
+3.type this pip install pygame-ce
+
+if you done all this do this to run game
+
+1.turn on your cmd
+
+2.type this  "C:\Users\(your pc name)\AppData\Local\Programs\Python\Python314\python.exe" "c:/Users/(your pc name)/OneDrive/Downloads/download_file_ver1.0/Game py/GameUpdate.py"
+
+*if it have (your pc name) type your computer user name
+
+and done have fun
