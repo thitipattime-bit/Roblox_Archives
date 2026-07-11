@@ -1,3 +1,11 @@
+how to download
+
+find download_file_ver1.0 folder
+
+go to download at top one
+
+and dowload as zip
+
 How to play ball bat game
 
 1.install code python
